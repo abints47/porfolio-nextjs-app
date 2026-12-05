@@ -10,6 +10,7 @@ import {
 } from "framer-motion";
 import Magnetic from "@/components/Magnetic";
 import ScrambleText from "@/components/ScrambleText";
+import ResumeButton from "@/components/ResumeButton";
 
 const words = ["interfaces", "experiences", "applications", "websites"];
 
@@ -143,6 +144,9 @@ export default function Hero() {
             >
               Get in touch
             </Link>
+          </Magnetic>
+          <Magnetic>
+            <ResumeButton variant="outline" label="Resume" />
           </Magnetic>
         </motion.div>
       </motion.div>

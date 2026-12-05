@@ -9,6 +9,7 @@ import ExperienceTimeline from "@/components/ExperienceTimeline";
 import CopyEmail from "@/components/CopyEmail";
 import NowBoard from "@/components/NowBoard";
 import Skills from "@/components/Skills";
+import ResumeButton from "@/components/ResumeButton";
 import { projects, socials } from "@/lib/data";
 
 export default function Home() {
@@ -62,17 +63,10 @@ export default function Home() {
                   <span className="text-muted">status</span>
                   <span className="text-accent">open to work</span>
                 </li>
-                <li className="flex justify-between border-b border-border pb-3">
-                  <a
-                    href="/Abin_Resume.pdf"
-                    download
-                    className="text-muted"
-                  >
-                    Resume PDF
-                  </a>
-                  <span>Download</span>
-                </li>
               </ul>
+              <div className="mt-5">
+                <ResumeButton label="Resume PDF" />
+              </div>
             </Reveal>
           </div>
         </section>

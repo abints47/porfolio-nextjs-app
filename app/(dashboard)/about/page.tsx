@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
+import ResumeButton from "@/components/ResumeButton";
 import { socials } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -66,14 +67,8 @@ export default function AboutPage() {
       </Reveal>
 
       {/* Resume */}
-      <section className="mt-8 text-center">
-        <a
-          href="/Abin_Resume.pdf"
-          download
-          className="rounded-full border border-accent px-8 py-3 font-mono text-accent transition-colors hover:bg-accent/10"
-        >
-          Download Resume PDF
-        </a>
+      <section className="mt-8 flex justify-center">
+        <ResumeButton variant="outline" label="Download Resume PDF" />
       </section>
 
       {/* Journey */}
