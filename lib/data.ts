@@ -39,24 +39,68 @@ export const projects = [
   },
 ];
 
-export const skills = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "TypeScript",
-  "React",
-  "Next.js",
-  "Tailwind CSS",
-  "Bootstrap",
-  "Prisma",
-  "PostgreSQL",
-  "Supabase",
-  "Git",
-  "SEO",
-  "Google Analytics",
-  "Keyword Research",
-  "Responsive Design",
-  "Web Performance",
+export type Skill = {
+  name: string;
+  /** Key resolved to an icon inside the Skills component. */
+  icon: string;
+  /** Displayed as a proficiency meter (0–100). */
+  level: number;
+};
+
+export type SkillGroup = {
+  key: "frontend" | "backend" | "tooling";
+  label: string;
+  title: string;
+  description: string;
+  featured?: boolean;
+  skills: Skill[];
+};
+
+export const skillGroups: SkillGroup[] = [
+  {
+    key: "frontend",
+    label: "frontend",
+    title: "Frontend",
+    description: "Interfaces that feel fast, responsive and effortless.",
+    featured: true,
+    skills: [
+      { name: "HTML5", icon: "html", level: 95 },
+      { name: "CSS3", icon: "css", level: 92 },
+      { name: "JavaScript", icon: "javascript", level: 90 },
+      { name: "TypeScript", icon: "typescript", level: 85 },
+      { name: "React", icon: "react", level: 90 },
+      { name: "Next.js", icon: "nextjs", level: 88 },
+      { name: "Tailwind CSS", icon: "tailwind", level: 92 },
+      { name: "Bootstrap", icon: "bootstrap", level: 80 },
+    ],
+  },
+  {
+    key: "backend",
+    label: "backend",
+    title: "Backend & data",
+    description: "APIs, databases and the logic behind the screen.",
+    skills: [
+      { name: "Node.js", icon: "node", level: 80 },
+      { name: "Express", icon: "express", level: 78 },
+      { name: "Prisma ORM", icon: "prisma", level: 78 },
+      { name: "PostgreSQL", icon: "postgresql", level: 75 },
+      { name: "Supabase", icon: "supabase", level: 80 },
+      { name: "MongoDB", icon: "mongodb", level: 72 },
+    ],
+  },
+  {
+    key: "tooling",
+    label: "tooling",
+    title: "Tooling & practice",
+    description: "The habits and tools that ship the work.",
+    skills: [
+      { name: "Git & GitHub", icon: "git", level: 88 },
+      { name: "Responsive Design", icon: "responsive", level: 92 },
+      { name: "SEO", icon: "seo", level: 80 },
+      { name: "Web Performance", icon: "performance", level: 82 },
+      { name: "Google Analytics", icon: "analytics", level: 75 },
+    ],
+  },
 ];
 
 export const experience = [

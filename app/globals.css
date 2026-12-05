@@ -12,18 +12,19 @@
 }
 
 :root {
-  /* Dark warm monochrome — near-black, ivory accent (always dark) */
-  --background: #0f0f0e;
-  --surface: #161615;
-  --foreground: #eaeae5;
-  --muted: #90908a;
-  --border: #242422;
-  --accent: #e4dfd2;
-  color-scheme: dark;
+  /* Black & white — pure neutral monochrome (Cuberto-inspired) */
+  --background: #f0f0f0;
+  --surface: #ffffff;
+  --foreground: #0a0a0a;
+  --muted: #6b6b6b;
+  --border: #e0e0e0;
+  --accent: #000000;
+  color-scheme: light;
 }
 
 html {
   height: 100%;
+  background-color: var(--background);
   scroll-behavior: smooth;
 }
 body {

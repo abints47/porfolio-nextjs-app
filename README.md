@@ -39,7 +39,7 @@
 
 **Design**
 
-- 🖤 **Monochrome dark theme** — warm near-black (`#0f0f0e`) with an ivory accent (`#e4dfd2`); hierarchy through weight and motion, not color
+- ⚫ **Black & white monochrome theme** — a Cuberto-inspired neutral palette (`#f0f0f0` canvas, pure black `#000000` accent); hierarchy through weight, contrast and motion, not color
 - 📊 **Editorial "Right now" board** — hairline-row now-page widget showing what I'm learning, building and what's next
 - 📑 **Minimal section headings** — titles that decode in with a text-scramble effect
 - 🧭 **Fixed blur navbar** — underline-grow hover states and a mobile hamburger menu
@@ -63,7 +63,7 @@
 3. **Right now** — learning / building / next up / daily drivers
 4. **Experience** — MakTal Technologies timeline
 5. **Projects** — featured work as tilt cards
-6. **Skills**
+6. **Skills** — grouped frontend / backend / tooling cards with animated proficiency meters
 7. **Into the terminal** — a fake terminal that types out its own script, forever
 8. **Contact** — big CTA, copy-email button and social links
 
@@ -156,12 +156,12 @@ Defined once in `app/globals.css` and consumed through Tailwind (`bg-accent`, `t
 
 ```css
 :root {
-  --background: #0f0f0e;  /* warm near-black   */
-  --surface:    #161615;  /* cards, terminal   */
-  --foreground: #eaeae5;  /* primary text      */
-  --muted:      #90908a;  /* secondary text    */
-  --border:     #242422;  /* hairlines         */
-  --accent:     #e4dfd2;  /* ivory highlight   */
+  --background: #f0f0f0;  /* neutral canvas    */
+  --surface:    #ffffff;  /* cards, terminal   */
+  --foreground: #0a0a0a;  /* primary ink       */
+  --muted:      #6b6b6b;  /* secondary text    */
+  --border:     #e0e0e0;  /* hairlines         */
+  --accent:     #000000;  /* pure black accent */
 }
 ```
 

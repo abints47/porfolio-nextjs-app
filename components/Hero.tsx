@@ -69,7 +69,7 @@ export default function Hero() {
 
         <motion.h1
           variants={item}
-          className="text-5xl font-bold tracking-tight sm:text-7xl"
+          className="text-6xl font-bold tracking-tighter sm:text-8xl"
         >
           Abin T S
         </motion.h1>

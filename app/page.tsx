@@ -8,7 +8,8 @@ import Terminal from "@/components/Terminal";
 import ExperienceTimeline from "@/components/ExperienceTimeline";
 import CopyEmail from "@/components/CopyEmail";
 import NowBoard from "@/components/NowBoard";
-import { projects, skills, socials } from "@/lib/data";
+import Skills from "@/components/Skills";
+import { projects, socials } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -125,17 +126,12 @@ export default function Home() {
         <section id="skills" className="mt-24 scroll-mt-24">
           <SectionHeading title="Skills" />
           <Reveal>
-            <ul className="flex flex-wrap gap-2.5">
-              {skills.map((skill) => (
-                <li
-                  key={skill}
-                  className="rounded-full border border-border px-4 py-1.5 text-sm text-muted transition-colors hover:border-accent/60 hover:text-foreground"
-                >
-                  {skill}
-                </li>
-              ))}
-            </ul>
+            <p className="mb-6 -mt-4 max-w-xl text-sm text-muted">
+              The stack I reach for most — frontend first, with the backend and
+              tooling that complete the picture.
+            </p>
           </Reveal>
+          <Skills />
         </section>
 
         {/* ── Into the terminal ─────────────────────────────── */}
